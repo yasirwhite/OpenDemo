@@ -35,8 +35,8 @@ Your agent sets it up, records your app, edits the video and hands you an .mp4.
 
 | | |
 |---|---|
-| **Unique cloners** | 768 |
-| **Last updated** | 2026-11-29 |
+| **Unique cloners** | 778 |
+| **Last updated** | 2026-11-30 |
 <!-- traffic:end -->
 
 ## Acknowledgements
